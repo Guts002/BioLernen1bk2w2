@@ -1,6 +1,6 @@
 # BioLernen1bk2w2
 
-Installierbare Bio-Lernapp (PWA) mit 43 kurzen Missionen aus Zellbiologie und Proteinbiosynthese. Der Lernfortschritt wird derzeit lokal im Browser gespeichert.
+Installierbare Bio-Lernapp (PWA) mit 43 kurzen Missionen aus Zellbiologie und Proteinbiosynthese. Jede Mission erklärt zuerst eine Idee, zeigt ein gelöstes Beispiel und lässt dich danach üben. Der Lernfortschritt wird derzeit lokal im Browser gespeichert.
 
 ## Lokal starten
 

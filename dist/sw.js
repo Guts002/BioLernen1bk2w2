@@ -1,5 +1,5 @@
-const CACHE = 'bio-lernen-v2';
-const ASSETS = ['./', './index.html', './app.js', './sync.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
+const CACHE = 'bio-lernen-v3';
+const ASSETS = ['./', './index.html', './app.js', './teach.js', './teach.css', './sync.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });

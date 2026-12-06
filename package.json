@@ -5,8 +5,14 @@
   "type": "module",
   "scripts": {
     "build": "esbuild src/sync.js --bundle --minify --format=esm --platform=browser --outfile=dist/sync.js",
-    "check": "node --check dist/app.js && node --check dist/sw.js"
+    "check": "node --check dist/teach.js && node --check dist/app.js && node --check dist/sw.js",
+    "test": "node tests/guided-learning.test.mjs"
   },
-  "dependencies": {"@supabase/supabase-js": "2.120.0"},
-  "devDependencies": {"esbuild": "0.28.2"}
+  "dependencies": {
+    "@supabase/supabase-js": "2.120.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "jsdom": "31.0.1"
+  }
 }
