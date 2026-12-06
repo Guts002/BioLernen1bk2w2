@@ -15,3 +15,12 @@ Die veröffentlichte HTTPS-Seite in Safari öffnen. Dann **Teilen** → **Zum Ho
 ## Hosting
 
 GitHub Pages veröffentlicht `dist/` über `.github/workflows/pages.yml`.
+
+## Geräteübergreifender Fortschritt mit Supabase
+
+Die App enthält bereits die E-Mail-Anmeldung und die Synchronisierung. Bis ein Supabase-Projekt verbunden ist, bleibt der Fortschritt lokal im Browser. Nach Einrichtung des Projekts:
+
+1. `supabase/schema.sql` im Projekt anwenden. Die Tabelle ist durch Row Level Security auf den angemeldeten Nutzer begrenzt.
+2. In Supabase Auth als Site URL `https://guts002.github.io/BioLernen1bk2w2/` setzen und dieselbe URL als Redirect URL erlauben.
+3. `dist/supabase-config.json` mit der Projekt-URL und dem **Publishable Key** füllen. Keine Secret- oder Service-Role-Keys in diese öffentliche Datei schreiben.
+4. Committen und pushen. Das GitHub-Pages-Workflow veröffentlicht die aktualisierte App.

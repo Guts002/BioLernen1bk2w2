@@ -1,0 +1,12 @@
+{
+  "name": "biolernen1bk2w2",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/sync.js --bundle --minify --format=esm --platform=browser --outfile=dist/sync.js",
+    "check": "node --check dist/app.js && node --check dist/sw.js"
+  },
+  "dependencies": {"@supabase/supabase-js": "2.120.0"},
+  "devDependencies": {"esbuild": "0.28.2"}
+}
