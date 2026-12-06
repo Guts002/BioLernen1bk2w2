@@ -14,7 +14,13 @@ Die veröffentlichte HTTPS-Seite in Safari öffnen. Dann **Teilen** → **Zum Ho
 
 ## Hosting
 
-GitHub Pages veröffentlicht `dist/` über `.github/workflows/pages.yml`.
+GitHub Pages veröffentlicht den Root des Branches `gh-pages`. `.github/workflows/ci.yml` prüft Änderungen auf `main`; für eine Veröffentlichung nach Änderungen an `dist/`:
+
+```sh
+npm run check && npm test && npm run build
+git add . && git commit -m "Update Bio Lernen" && git push
+git subtree push --prefix=dist origin gh-pages
+```
 
 ## Geräteübergreifender Fortschritt mit Supabase
 
