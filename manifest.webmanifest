@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "BioLernen1bk2w2",
+  "short_name": "Bio Lernen",
+  "description": "Zellbiologie und Proteinbiosynthese in kurzen interaktiven Missionen lernen.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101c36",
+  "theme_color": "#101c36",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
